@@ -14,6 +14,7 @@ This port stands on Nijntje en de Dieren. What a sister program needs is in [its
 | "hoor, kijk en kies" with space and arrow keys: `FormKeyUp` forgets the flag the buttons look at (here 1070:0f29) and skips a group during the reward. Repaired with 25 bytes in `tools/recomp.json` `fixes`; the idea comes from Nijntje en de School. Check: `check-play.mjs keys` | Nijntje programs with "hoor, kijk en kies" |
 | The module in `fixes` is the name in the NE header, not the file name. A wrong name was skipped without a word; `loader16.py` now stops | every port with `fixes` |
 | WebKit shows a canvas one drawing late: `draw()` in `source/web/main.js` draws a still picture twice more (from Nijntje en het Feest) | every port with this page |
+| Waiting costs processor time: `maybeYield` in `source/host/system16.js` slept only after 200 empty `PeekMessage` calls. After 10 the same scene costs 0.96 instead of 4.12 ms per picture, at the same pace | every port with this host |
 | `check-installed.mjs` takes a free port. With the fixed one two projects drove, and closed, each other's browser | in the port kit |
 | `half()` in `tools/lib/play.mjs` counts a click only when the picture reacts. A test that only counted its own clicks reported a finished set that was not finished | every check |
 

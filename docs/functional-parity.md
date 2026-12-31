@@ -40,7 +40,7 @@ The program moves things in two ways: new pictures slide in on a Windows timer o
 | Touch cursor, simulated controller from start to restart, F9, skip and mute. Chromium, Firefox, WebKit | passed |
 | Refused downloads (429 with and without Retry-After, 503) and answers cut in half. Chromium, Firefox, WebKit | passed; 4 requests to the start screen, 16.3 MB after the play-through |
 | Website update with a returning player, an open tab and a new visitor (simulated older version) | passed, Chromium (39 checks) |
-| Processor time, a phone's screen, halves sliding in one after another | first reading 4.8 ms per picture on a computer that was 126% busy, over the limit of 4 ms; to be repeated when it is quiet. Memory level at 67 MB |
+| Processor time, a phone's screen, halves sliding in one after another | 0.96 ms per picture on the busiest thread; memory level at 67 MB |
 | Fixed tables ([table-limits.md](table-limits.md)) | all 72 files fit |
 | Built again from a fresh clone | the same website, byte for byte |
 | Opened only: about, help, exit | opened |
@@ -54,6 +54,7 @@ Not tested: a real controller, a real iPhone, iPad or Android device, native Win
 | The reward picture flew past five times too fast | the port's `GetTickCount` was finer than that of Windows 3.1 | speed in `tools/game.mjs` and `check-play.mjs helften1` |
 | In "hoor, kijk en kies" an arrow key during the reward skipped a group, also in the original's code | `TfrmBegrip.FormKeyUp` does not look at 1070:0f29 as the buttons do; repaired in `tools/recomp.json` | `check-play.mjs keys`; fails on the build without the repair |
 | WebKit could show the picture before the current one | it shows a canvas one drawing late | "the screen shows the new window too" in `tools/game.mjs` |
+| The game thread used 4.1 ms of processor time per picture, more than the 4 ms wanted for slow phones | a waiting program asked for messages 200 times before it slept 1 ms, now 10 times | `check-speed.mjs` |
 | Console error while scrolling with a finger | a touch that can no longer be cancelled was cancelled | `check-controls.mjs touch` |
 
 No defects are open.
