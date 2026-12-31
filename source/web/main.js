@@ -67,9 +67,10 @@ function layout() {
   if (!vcursor.hidden) placeCursor();
   placeSkip();
 }
+let again = 0;
 function draw() {
   const seq = Atomics.load(ctl, CTL.FRAME_SEQ);
-  if (seq === lastSeq && !redraw) return;
+  if (seq !== lastSeq || redraw) again = 2; else if (again) again--; else return;   // WebKit shows a canvas one drawing late: draw a still picture again
   const t0 = performance.now();
   if (seq !== lastSeq && seq) { renderer.upload(frame.subarray((seq & 1) * SLOT, (seq & 1) * SLOT + SLOT)); perf.pictures++; fps.pictures++; }
   lastSeq = seq; redraw = false;

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Helften and Begrip choose their pictures at random, so docs/screens.json leaves those places out. This proves that
+"""Helften and Begrip choose their pictures at random, so equal photographs need luck or patience. This proves that
 each place shows a whole picture of the right set of the disc, in the original's photographs and in the port's.
     python3 -I tools/check-random.py        needs Pillow"""
 import glob, os, sys

@@ -77,7 +77,7 @@ class Program:
         mechanics). Applied to the loaded image before translation, never to the files; the original bytes are checked."""
         self.fixes = []
         for mod, seg, off, old, new, why in self.game_fixes:
-            if (mod, seg) not in self.segs: continue
+            if (mod, seg) not in self.segs: raise ValueError('game fix for unknown module %s, segment %d; modules: %s' % (mod, seg, ', '.join(self.by_name)))
             buf = self.segs[(mod, seg)]['data']
             old, new = bytes.fromhex(old), bytes.fromhex(new)
             if bytes(buf[off:off + len(old)]) != old:

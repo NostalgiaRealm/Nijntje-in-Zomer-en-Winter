@@ -5,7 +5,16 @@
    "files": [
     "original-game-decompiled/original/disc/NIJNTJE/NIJNTJE4/NIJNTJE4.EXE"
    ],
-   "fixes": []
+   "fixes": [
+    [
+     "NIJNTJEA",
+     2,
+     "2d31",
+     "3c037503e992003c007511",
+     "803e290f00751308c07511",
+     "TfrmBegrip.FormKeyUp: keys wait while the reward passes (1070:0f29), as the buttons on the screen do. Without this an arrow key started the next group under it and one group was skipped"
+    ]
+   ]
   }
  }
 }

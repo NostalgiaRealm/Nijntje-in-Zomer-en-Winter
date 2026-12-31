@@ -1,5 +1,5 @@
 // How the port kit's checks (tools/kit/) play this game: recompiled code in a worker, mouse or finger.
-import { at, back, boot, click, half, ini, open, options, question, reward, st, until } from './lib/play.mjs';
+import { at, back, boot, click, colour, half, ini, open, options, question, reward, seen, st, until } from './lib/play.mjs';
 export default {
   title: 'Nijntje in Zomer en Winter', github: 'NostalgiaRealm/Nijntje-in-Zomer-en-Winter', gitlab: 'Nostalgia_Realm/Nijntje-in-Zomer-en-Winter',
   site: 'dist', path: '/nijntjezomerwinter/', live: 'https://games.nostalgiarealm.com/nijntjezomerwinter/', locale: 'nl-NL',
@@ -18,7 +18,9 @@ export default {
     const speed = await reward(p); await half(p); await p.shot('second-set');
     check('eight halves, a picture passes, then the second set', speed > 45 && speed < 95, `${speed} px/s, the original 73`); await back(p);
     // "hoor, kijk en kies": one question
-    await open(p, 'TfrmBegrip'); const q = await question(p); check('one question asked and answered', true, q.left ? 'left' : 'right'); await p.shot('begrip'); await back(p);
+    await open(p, 'TfrmBegrip');
+    if (p.kind === 'browser') { await p.sleep(400); const a = await seen(p, 150, 440), b = await colour(p, 150, 440); check('the screen shows the new window too', a === b, `${a} ${b}`); }
+    const q = await question(p); check('one question asked and answered', true, q.left ? 'left' : 'right'); await p.shot('begrip'); await back(p);
     // reading: speech
     await open(p, 'TfrmLees'); await until(p, () => __game.state().talk > 1200, 20000, 'speech'); await p.sleep(700);
     const a = (await st(p)).audio; check('the page is read aloud', a.playing && a.context === 'running' && !a.failed, JSON.stringify(a)); await p.shot('lees'); await back(p);

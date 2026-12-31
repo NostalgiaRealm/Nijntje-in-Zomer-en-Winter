@@ -1,5 +1,6 @@
 // This game's steps for the checks, on top of the port kit's player p (tools/kit/lib.mjs): places are in the
 // game's own 640x480 pixels. With a finger the cursor is slid there and tapped (the port's default).
+import { decode } from '../screens.mjs';
 import { touchpad } from './touch.mjs';
 /** the pictures of the main menu; Lees is the winter book, Lees2 the summer book in the same window */
 export const ACTIVITY = { TfrmLees: [245, 227], Lees2: [390, 227], TfrmBegrip: [245, 372], TfrmHelften: [390, 372] };
@@ -25,6 +26,11 @@ export function finger(p) {
 export async function click(p, x, y) { if (p.touch) await finger(p).click(x, y); else { const m = p.page.mouse; await m.move(...await at(p, x, y)); await p.sleep(80); await m.down(); await p.sleep(80); await m.up(); await p.sleep(80); } }
 /** The colour of one pixel of the game's picture, '#rrggbb'. */
 export const colour = (p, x, y) => p.page.evaluate(([a, b]) => { const f = window.__game.picture(), c = 640 * 480 + f[b * 640 + a] * 3; return '#' + [0, 1, 2].map((k) => f[c + k].toString(16).padStart(2, '0')).join(''); }, [x, y]);
+/** The colour the player sees at that place, from a photograph of the window. The game's own picture can be right while the screen is a picture behind (WebKit). */
+export async function seen(p, x, y) {
+  const [cx, cy] = await at(p, x, y), { rgb } = decode(await p.page.screenshot({ clip: { x: Math.round(cx), y: Math.round(cy), width: 1, height: 1 }, scale: 'css' }));
+  return '#' + [0, 1, 2].map((k) => rgb[k].toString(16).padStart(2, '0')).join('');
+}
 export const isColour = (p, x, y, want, what, ms = 8000) => p.until(([a, b, w]) => { const f = window.__game.picture(), c = 640 * 480 + f[b * 640 + a] * 3; return '#' + [0, 1, 2].map((k) => f[c + k].toString(16).padStart(2, '0')).join('') === w; }, [x, y, want], ms, what);
 const screen = (p, name, ms = 40000) => p.until((n) => window.__game.state().screen === n, name, ms, name);
 /** Until the picture stands still: while one slides in, the program itself ignores its buttons. */

@@ -21,14 +21,14 @@ The exact title is "nijntje in zomer en winter" (title screen and about box). Th
 
 ## Reused code
 
-Everything general comes from Nijntje en de Dieren 1.0.0 (commit in its tag `v1.0.0`), which took it from Zoeken naar Robot Spot, Grote Groene Muizen - Kolder Keuken and Wine's function list (`tools/win16-specs/`, LGPL, see its SOURCE.md). Changed here: `GetTickCount` moves in steps of 55 ms as in Windows 3.1, and touches that cannot be cancelled are left alone. Own parts: `source/game.js`, `source/NIJNTJE.INI`, `source/help/`, `tools/game.mjs`, `tools/lib/play.mjs`, `tools/check-*.{mjs,py}`, `docs/`.
+Everything general comes from Nijntje en de Dieren 1.0.0 (commit in its tag `v1.0.0`), which took it from Zoeken naar Robot Spot, Grote Groene Muizen - Kolder Keuken and Wine's function list (`tools/win16-specs/`, LGPL, see its SOURCE.md). Changed here: `GetTickCount` moves in steps of 55 ms as in Windows 3.1, a still picture is drawn again for WebKit (from Nijntje en het Feest), one key fault of the original is repaired in `tools/recomp.json`, and touches that cannot be cancelled are left alone. Own parts: `source/game.js`, `source/NIJNTJE.INI`, `source/help/`, `tools/game.mjs`, `tools/lib/play.mjs`, `tools/check-*.{mjs,py}`, `docs/`.
 
 ## Commands
 
 | Task | Command |
 |---|---|
 | Translate, build, serve | `npm run recompile && npm run build && npm run serve` |
-| Whole activities | `Q node tools/check-play.mjs helften1…4\|begrip1…3\|lees\|lees2\|rijm`, side by side |
+| Whole activities | `Q node tools/check-play.mjs helften1…4\|begrip1…3\|lees\|lees2\|rijm\|keys`, side by side |
 | Tables and screens | `npm run check`, `python3 -I tools/check-random.py` (Pillow); pictures side by side: `node tools/screens.mjs check docs/screens.json --out work/screens` |
 | Play-through, 3 browsers | `Q node tools/kit/check-browsers.mjs`, also with `--phone` |
 | Installed Chrome and Firefox | `Q node tools/kit/check-installed.mjs chrome\|firefox` |

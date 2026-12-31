@@ -2,6 +2,8 @@
 
 The Dutch CD-ROM for young children from 1997, made by Addo Stuur after the books by Dick Bruna and published by A.W. Bruna Uitgevers. Two read-along books, one about winter and one about summer, and two games: find the right picture ("hoor, kijk en kies") and find the other half ("wat is de andere helft?"). It runs in desktop and mobile browsers and as an app for Windows, Linux and macOS.
 
+![Hoor, kijk en kies: nijntje aan de ringen](docs/card.png)
+
 - **Play:** https://games.nostalgiarealm.com/nijntjezomerwinter/
 - **Download:** Windows (installer or portable zip), Linux (AppImage or tar.gz) and macOS (zip) on the release pages of [GitHub](https://github.com/NostalgiaRealm/Nijntje-in-Zomer-en-Winter/releases) and [GitLab](https://gitlab.com/Nostalgia_Realm/Nijntje-in-Zomer-en-Winter/-/releases). The game is inside; it works without internet.
 
