@@ -42,6 +42,7 @@ The program moves things in two ways: new pictures slide in on a Windows timer o
 | Website update with a returning player, an open tab and a new visitor (simulated older version) | passed, Chromium (39 checks) |
 | Processor time, a phone's screen, halves sliding in one after another | 0.96 ms per picture on the busiest thread; memory level at 67 MB |
 | Fixed tables ([table-limits.md](table-limits.md)) | all 72 files fit |
+| The public website, signed out, 31 December 2026: 18 build files and 599 disc files, ranges, 404 and 416 answers, gzip; the first line with a restart in Chromium, Firefox and WebKit; card, game page and Play button in English, Dutch, Spanish and German | passed (718 checks; 8 of 8 in each browser) |
 | Built again from a fresh clone | the same website, byte for byte |
 | Opened only: about, help, exit | opened |
 

@@ -9,6 +9,6 @@
 - [x] Git repository, release build, full test round
 - [x] Linux, Windows and macOS packages
 - [x] GitHub, GitLab, release files
-- [ ] Website address and Ready to Play card (en, nl, es, de): everything is on the server; waits for `sudo bash ~/nijntjezomerwinter-install/install-on-server.sh`
-- [ ] Signed-out verification of everything public: done for GitHub and GitLab, the website after the step above
+- [x] Website address and Ready to Play card (en, nl, es, de), live since 31 December 2026
+- [x] Signed-out verification of everything public
 - [x] Shared notes, tool archive, memory
