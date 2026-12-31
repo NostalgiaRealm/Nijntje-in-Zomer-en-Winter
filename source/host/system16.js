@@ -61,7 +61,7 @@ export async function createSystem({ meta, api, module, io, nCmdShow = 1, dir = 
   sys.maybeYield = () => {
     const t = io.clock();
     if (t - lastPresent >= 16) sys.present();
-    if (++emptyPeeks > 200) { emptyPeeks = 0; io.wait(1); }
+    if (++emptyPeeks > 10) { emptyPeeks = 0; io.wait(1); }   // a program that waits for its next 55 ms tick only asks for messages
   };
   sys.paletteChanged = () => { sys.gdi.palVersion++; sys.gdi.markDirty({ l: 0, t: 0, r: 640, b: 480 }); };
   sys.caretChanged = () => {};
