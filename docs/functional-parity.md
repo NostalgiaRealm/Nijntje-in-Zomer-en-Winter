@@ -36,7 +36,7 @@ The program moves things in two ways: new pictures slide in on a Windows timer o
 |---|---|
 | Played: a whole set of "wat is de andere helft?" with its reward and the next set, a question of "hoor, kijk en kies", reading aloud, options changed, closed and started again. Chromium, Firefox, WebKit, each also at phone size, and installed Chrome and Firefox | passed |
 | Chromium: all four sets, all 15 questions, both books to the end, reading without the rhyming word | passed |
-| The first line in Chrome on Android (emulator, real taps, turned), Linux AppImage and folder, Windows installer and zip under Wine (new prefixes, two cold starts photographed) | run on the finished files, after this page was written: the result is in the release text |
+| The first line in Chrome on Android (emulator, real taps, turned), Linux AppImage and folder, Windows installer and zip under Wine (new prefixes, two cold starts photographed) | passed |
 | Touch cursor, simulated controller from start to restart, F9, skip and mute. Chromium, Firefox, WebKit | passed |
 | Refused downloads (429 with and without Retry-After, 503) and answers cut in half. Chromium, Firefox, WebKit | passed; 4 requests to the start screen, 16.3 MB after the play-through |
 | Website update with a returning player, an open tab and a new visitor (simulated older version) | passed, Chromium (39 checks) |

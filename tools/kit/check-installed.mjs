@@ -61,7 +61,7 @@ async function firefox() {
     waitForFunction: async (fn, arg, { timeout }) => { const end = Date.now() + timeout; while (Date.now() < end) { if (await evaluate(fn, arg).catch(() => false)) return; await sleep(150); } throw new Error('timeout: ' + fn); },
     locator: (sel) => { const l = { first: () => l, boundingBox: () => box(sel), isVisible: () => evaluate((s) => !!document.querySelector(s)?.getClientRects().length, sel), scrollIntoViewIfNeeded: () => evaluate((s) => document.querySelector(s).scrollIntoView({ block: 'nearest' }), sel) }; return l; },
     keyboard: { press: (k) => tap({ KeyE: 'e', Enter: '\uE006', Escape: '\uE00C' }[k] ?? k), type: async (t, { delay = 50 } = {}) => { for (const c of t) { await tap(c); await sleep(delay); } } },
-    screenshot: async ({ path: f }) => fs.writeFileSync(f, Buffer.from((await send('browsingContext.captureScreenshot', { context })).data, 'base64')),
+    screenshot: async ({ path: f, clip } = {}) => { const png = Buffer.from((await send('browsingContext.captureScreenshot', { context, ...(clip && { clip: { type: 'box', ...clip } }) })).data, 'base64'); if (f) fs.writeFileSync(f, png); return png; },
   };
   return { context: {}, page, close: () => send('browser.close').catch(() => {}) };
 }
