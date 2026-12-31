@@ -1,0 +1,17 @@
+nijntje in zomer en winter (1997)
+
+Dit is de originele Nederlandse cd-rom uit 1997, gemaakt door Addo Stuur en uitgegeven door A.W. Bruna Uitgevers, naar de boeken van Dick Bruna. Programma: Visual Reality, Daniël Meure. Stem: Femke de Velde. Het Windows-programma is omgezet naar WebAssembly. De tekeningen, teksten en geluiden komen ongewijzigd van de cd.
+
+Zo speel je
+Kies in het hoofdmenu een van de vier onderdelen: het winterboek, het zomerboek, "hoor, kijk en kies" of "wat is de andere helft?". De rode pijl op elk scherm brengt je terug.
+
+Samen lezen
+De boekjes kunnen het rijmwoord of de laatste woorden weglaten, zodat het kind ze zelf zegt. Open in het hoofdmenu de instellingen van het spel (tandwiel, of Alt+Shift+F1) en kies bij "Voorleesboekje". Met een toets hoor je de weggelaten woorden.
+
+Anders dan op de cd
+Pauze, overslaan, aanraken met een zichtbare aanwijzer, controller en deze instellingen zijn toegevoegd.
+
+Je instellingen staan in deze browser of app.
+
+Broncode en downloads: github.com/NostalgiaRealm/Nijntje-in-Zomer-en-Winter
+Het spel en nijntje blijven eigendom van de oorspronkelijke makers. Deze versie is een project van fans zonder winstoogmerk.

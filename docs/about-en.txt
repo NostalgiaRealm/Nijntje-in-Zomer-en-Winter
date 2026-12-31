@@ -1,0 +1,17 @@
+nijntje in zomer en winter (1997)
+
+This is the original Dutch CD-ROM from 1997, made by Addo Stuur and published by A.W. Bruna Uitgevers, after the books by Dick Bruna. Programming: Visual Reality, Daniël Meure. Voice: Femke de Velde. The Windows program was converted to WebAssembly. The drawings, texts and sounds come unchanged from the disc. All speech is Dutch.
+
+How to play
+Choose one of the four parts in the main menu: the winter book, the summer book, "listen, look and choose" or "what is the other half?". The red arrow on each screen goes back.
+
+Reading together
+The books can leave out the rhyming word or the last words, for the child to say. Open the settings of the game in the main menu (cogwheel, or Alt+Shift+F1) and choose under "Voorleesboekje". Any key says the missing words.
+
+Different from the disc
+Pause, skipping, touch with a visible cursor, controller support and these settings were added.
+
+Your settings are kept in this browser or app.
+
+Source and downloads: github.com/NostalgiaRealm/Nijntje-in-Zomer-en-Winter
+The game and Miffy remain the property of their original makers. This version is a non-profit fan project.

@@ -1,0 +1,11 @@
+{
+ "analysis": "original-game-decompiled/analysis",
+ "programs": {
+  "nijntje4": {
+   "files": [
+    "original-game-decompiled/original/disc/NIJNTJE/NIJNTJE4/NIJNTJE4.EXE"
+   ],
+   "fixes": []
+  }
+ }
+}

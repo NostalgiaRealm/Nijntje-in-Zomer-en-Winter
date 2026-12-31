@@ -1,0 +1,150 @@
+object frmMenu: TfrmMenu
+  Left = 274
+  Top = 186
+  BorderStyle = bsNone
+  Caption = 'nijntje en oma en opa'
+  ClientHeight = 551
+  ClientWidth = 773
+  Font.Color = clBlack
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = { 766 bytes }
+  KeyPreview = True
+  PixelsPerInch = 96
+  PopupMenu = PopupMenu1
+  OnActivate = FormActivate
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnDeactivate = FormDeactivate
+  OnKeyUp = FormKeyUp
+  OnPaint = FormPaint
+  TextHeight = 13
+  object Grouper1: TGrouper
+    Left = 64
+    Top = 24
+    Width = 640
+    Height = 480
+    object Image1: TImage
+      Left = 0
+      Top = 0
+      Width = 640
+      Height = 480
+      Align = alClient
+      AutoSize = True
+    end
+    object HotImage1: THotImage
+      Left = 552
+      Top = 376
+      Width = 41
+      Height = 49
+      OnMouseDown = HotImage1MouseDown
+      OnMouseUp = HotImage1MouseUp
+      Pen.Color = clWhite
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object HotImage2: THotImage
+      Left = 48
+      Top = 376
+      Width = 57
+      Height = 57
+      OnMouseDown = HotImage2MouseDown
+      OnMouseUp = HotImage2MouseUp
+      Pen.Color = clWhite
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object HotImage4: THotImage
+      Left = 325
+      Top = 162
+      Width = 84
+      Height = 55
+      OnMouseDown = HotImage4MouseDown
+      OnMouseUp = HotImage4MouseUp
+      Pen.Color = clYellow
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object HotImage5: THotImage
+      Left = 180
+      Top = 308
+      Width = 41
+      Height = 49
+      OnMouseDown = HotImage5MouseDown
+      OnMouseUp = HotImage5MouseUp
+      Pen.Color = clYellow
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object HotImage6: THotImage
+      Left = 325
+      Top = 308
+      Width = 41
+      Height = 49
+      OnMouseDown = HotImage6MouseDown
+      OnMouseUp = HotImage6MouseUp
+      Pen.Color = clYellow
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object HotImage3: THotImage
+      Left = 180
+      Top = 162
+      Width = 84
+      Height = 55
+      OnMouseDown = HotImage3MouseDown
+      OnMouseUp = HotImage3MouseUp
+      Pen.Color = clYellow
+      Pen.Style = psClear
+      Pen.Width = 6
+      HotPen.Color = clBlue
+      HotPen.Width = 6
+      AutoSize = True
+    end
+    object MediaPlayer1: TMediaPlayer
+      Left = 144
+      Top = 432
+      Width = 253
+      Height = 30
+      Visible = False
+      TabOrder = 0
+    end
+  end
+  object PrintTimer: TTimer
+    Enabled = False
+    Interval = 100
+    OnTimer = PrintTimerTimer
+    Left = 96
+    Top = 48
+  end
+  object PopupMenu1: TPopupMenu
+    Left = 32
+    Top = 56
+    object dummy1: TMenuItem
+      Caption = 'dummy'
+      Visible = False
+      OnClick = dummy1Click
+    end
+  end
+  object Timer1: TTimer
+    OnTimer = Timer1Timer
+    Left = 88
+    Top = 88
+  end
+end

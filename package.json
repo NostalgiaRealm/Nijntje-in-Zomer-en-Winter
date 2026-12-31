@@ -1,0 +1,28 @@
+{
+  "name": "nijntje-in-zomer-en-winter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "nijntje in zomer en winter (1997): the original 16-bit Windows program recompiled to WebAssembly",
+  "type": "module",
+  "scripts": {
+    "recompile": "\"${PORT_PYTHON:-python3}\" tools/recomp/build.py --out public/game",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs --port 8097",
+    "headless": "node tools/host-test/run-node.mjs",
+    "desktop": "node tools/build.mjs && electron .",
+    "desktop:prepare": "node tools/build.mjs && node tools/prepare-icons.mjs --check",
+    "desktop:linux": "npm run desktop:prepare && electron-builder --linux --x64 --publish never",
+    "desktop:win": "npm run desktop:prepare && electron-builder --win --x64 --publish never",
+    "desktop:mac": "npm run desktop:prepare && node tools/kit/dist-mac.mjs --out \"${MAC_OUT:-release/mac}\"",
+    "check": "node tools/check-tables.mjs && node tools/screens.mjs check docs/screens.json"
+  },
+  "main": "electron/main.mjs",
+  "author": "NostalgiaRealm",
+  "homepage": "https://games.nostalgiarealm.com/nijntjezomerwinter/",
+  "devDependencies": {
+    "electron": "45.3.2",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2"
+  }
+}

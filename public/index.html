@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0c3a8c">
+<title>nijntje in zomer en winter (1997)</title>
+<link rel="icon" href="src/web/icon.png">
+<link rel="stylesheet" href="src/web/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="screen" width="640" height="480" tabindex="0" aria-label="nijntje in zomer en winter"></canvas>
+    <div id="vcursor" hidden></div>
+    <div id="start" class="overlay">
+      <div class="card">
+        <h1 data-t="title"></h1>
+        <p class="sub" data-t="sub"></p>
+        <button id="play" class="primary" disabled data-t="loading"></button>
+        <p id="status" class="status" role="status"></p>
+      </div>
+    </div>
+    <div id="paused" class="overlay port" hidden><div class="card"><h2 data-t="paused"></h2><button id="resume" class="primary" data-t="resume"></button></div></div>
+  </div>
+  <button id="b-skip" class="port" hidden data-t="skip" data-title="skipTitle"></button>
+  <div id="fps" class="port" hidden></div>
+  <div id="note" class="port" role="status" hidden></div>
+  <div id="net" class="port" role="status" hidden><span id="net-text"></span> <button id="net-retry" hidden data-t="retry"></button></div>
+  <div id="bar" class="port" role="toolbar">
+    <button id="b-settings" data-title="settings">⚙</button>
+    <button id="b-mute" data-title="mute" aria-pressed="false">🔊</button>
+    <button id="b-full" data-title="full">⛶</button>
+    <button id="b-pause" data-title="pause">⏸</button>
+  </div>
+  <div id="settings" class="panel port" role="dialog" aria-labelledby="set-h" hidden>
+    <h2 id="set-h" data-t="settings"></h2>
+    <div class="row"><button id="s-options" data-t="gameOptions"></button></div>
+    <p class="hint" data-t="optionsHint"></p>
+    <label><span data-t="volume"></span> <output id="o-vol"></output><input id="s-vol" type="range" min="0" max="100" step="5"></label>
+    <label><span data-t="scaling"></span>
+      <select id="s-smooth"><option value="smooth" data-t="smooth"></option><option value="pixel" data-t="sharp"></option></select></label>
+    <label class="check"><input id="s-skip" type="checkbox"> <span data-t="showSkip"></span></label>
+    <label class="check"><input id="s-fps" type="checkbox"> <span data-t="showFps"></span></label>
+    <label class="check"><input id="s-touch" type="checkbox"> <span data-t="touchCursor"></span></label>
+    <label><span data-t="padSpeed"></span> <output id="o-pad"></output><input id="s-pad" type="range" min="20" max="200" step="10"></label>
+    <label><span data-t="language"></span>
+      <select id="s-lang"><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+    <div class="row"><button id="s-hide" data-t="hide"></button></div>
+    <p class="hint" data-t="hideHint"></p>
+    <details><summary data-t="controls"></summary><pre data-t="controlsText"></pre></details>
+    <details><summary data-t="reset"></summary><p class="hint" data-t="resetHint"></p><div class="row"><button id="s-erase" data-t="erase"></button></div></details>
+    <details id="dev"><summary data-t="dev"></summary><div id="d-tools"></div></details>
+    <p class="hint" id="s-info"></p>
+    <div class="row"><button id="s-about" data-t="about"></button><button id="s-close" class="primary" data-t="close"></button></div>
+  </div>
+  <div id="help" class="panel port" role="dialog" aria-labelledby="help-h" hidden>
+    <h2 id="help-h"></h2>
+    <div id="help-topics" class="row"></div>
+    <div id="help-text"></div>
+    <div class="row"><button id="help-close" class="primary" data-t="close"></button></div>
+  </div>
+</div>
+<div id="print" class="overlay" role="dialog" aria-labelledby="print-h" hidden>
+  <div class="card">
+    <h2 id="print-h" data-t="print"></h2>
+    <div id="print-pages"></div>
+    <div class="row"><button id="print-go" class="primary" data-t="printGo"></button><button id="print-save" data-t="printSave"></button><button id="print-close" data-t="close"></button></div>
+  </div>
+</div>
+<script type="module" src="src/web/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+MUIZEN MET NIJNTJE
+
+[oktober 1997]
+
+BELANGRIJK: LEES DIT EERST
+Dit programma uit de reeks Muizen met Nijntje kan worden gespeeld vanaf cd-rom en op de harde schijf worden 
+geïnstalleerd. In beide gevallen moet de CD-ROM in de speler zitten als Nijntje wordt gespeeld.
+
+INHOUDSOPGAVE
+
+NIJNTJE ONDER WINDOWS 95 - GROTE LETTERTYPEN
+NIJNTJE EN EEN COMPUTER INGESTELD OP 16 KLEUREN
+NIJNTJE AFSLUITEN
+INSTELLINGEN KIEZEN IN NIJNTJE
+NIJNTJE EN GELUID
+
+NIJNTJE ONDER WINDOWS 95 - GROTE LETTERTYPEN
+In Windows 95 is het mogelijk de computer in te stellen op grote lettertypen. Als voor deze instelling is gekozen, 
+is de schermindeling van Nijntje enigszins verschoven. U moet de computer instellen op kleine lettertypen. Dat 
+doet u zo:
+
+Klik op Start.
+Klik op Instellingen.
+Klik op Configuratiescherm.
+Klik op het pictogram Beeldscherm.
+Klik op tabblad Instellingen.
+Kies bij Tekengrootte voor Kleine lettertypen.
+Klik op Toepassen.
+Klik op Ja om de computer opnieuw op te starten.
+
+NIJNTJE EN EEN COMPUTER INGESTELD OP 16 KLEUREN
+Op computers die ingesteld staan op 16 kleuren, kan Nijntje niet worden afgespeeld.
+Nijntje ziet er dan helaas niet meer uit als Nijntje.
+U moet de computer instellen op minimaal 256 kleuren.
+Raadpleeg de Oplosser Beeldscherm, die vindt u in de programmagroep Muizen met Nijntje.
+
+NIJNTJE AFSLUITEN
+Het programma kunt u te allen tijde afsluiten met de toetsencombinatie Alt+F4, ook als gekozen is voor de optie 
+om het toetsenbord uit te schakelen.
+
+INSTELLINGEN KIEZEN IN NIJNTJE
+U kunt de besturing van het programma en enkele andere opties zelf instellen. Het venster Instellingen krijgt u te 
+zien wanneer u in het openingsvenster van Nijntje drukt op de toetsencombinatie Alt+Shift+F1.
+
+NIJNTJE EN GELUID
+Nijntje maakt gebruik van "twee soorten geluid": WAV-bestanden en MIDI-bestanden.
+Om de WAV-bestanden te kunnen horen (de door Femke de Velde uitgesproken teksten), moet u in het bezit zijn 
+van een computer met een geluidskaart die 16 bits geluiden ondersteunt. De piepjes die u hoort bij onder andere 
+het indrukken van de muisknop, zijn van het type MIDI.
+
+Hoort u alleen piepjes maar geen stemgeluid, dan moet u uw Audio-apparaten binnen Windows instellen.
+Hoort u alleen stemgeluid maar geen muziek, dan moet u uw MIDI-apparaten en -instrumenten instellen.
+Hoort u geen van beide, dan moet u zowel uw Audio- als uw MIDI-apparaten en -instrumenten instellen.
+
+P.S. Voor alle duidelijkheid: deze handelingen zijn überhaupt nodig voor het afspelen van WAV en MIDI binnen 
+Windows en heeft niets van doen met Nijntje.
+
+Het instellen van de Audio-apparaten.
+* Zorg dat de geluidskaart goed is geïnstalleerd (zie handleiding geluidskaart).
+* Zorg dat de stuurbestanden voor audio goed zijn geïnstalleerd (zie handleiding 
+geluidskaart).
+* Indien er achter op de geluidskaart een volumeregelaar zit, zet u deze open.
+* Zorg dat de volumeregeling binnen Windows 95 voor het hoofdvolume en voor WAVE open staan, en dat het 
+WAVE-gedeelte niet is gedempt.
+* Zorg ervoor dat de luidsprekers goed zijn aangesloten en dat de eventuele volumeregelaar hiervan open staat. 
+(Let erop dat indien uw luidsprekers een ingebouwde versterker hebben, u de luidsprekers aansluit op de uitgang 
+LINE-OUT van de geluidskaart en niet op de gewone speaker-uitgang).
+* Probeer binnen Windows met de Mediaspeler een geluidsbestand (*.WAV) af te spelen. Indien dit lukt, hoort u 
+in Nijntje stemgeluid.
+
+Het instellen van de Midi-apparaten en -instrumenten.
+* Zorg dat de geluidskaart goed is geïnstalleerd (zie handleiding geluidskaart).
+* Zorg dat de stuurbestanden voor de MIDI-apparaten en -instrumenten goed zijn geïnstalleerd (zie handleiding 
+geluidskaart).
+* Indien er achter op de geluidskaart een volumeregelaar zit, zet u deze open.
+* Zorg dat de volumeregeling binnen Windows voor het hoofdvolume en voor MIDI open staan, en dat het 
+MIDI-gedeelte niet is gedempt.
+* Zorg ervoor dat de luidsprekers goed zijn aangesloten en dat de eventuele volumeregelaar hiervan open staat. 
+(Let erop dat indien u luidsprekers een ingebouwde versterker hebben dat u de luidsprekers aansluit op de 
+uitgang LINE-OUT van de geluidskaart en niet op de gewone speaker-uitgang).
+* Zorg ervoor dat de MIDI-bestanden worden afgespeeld door het gewenste MIDI-apparaat. Hebt u een externe 
+keyboard of synthesizer aangesloten, dan moet de MIDI gestuurd worden naar MIDI out. Wilt u de MIDI door 
+de geluidskaart zelf laten afspelen, dan kiest u voor de FM-synthese of, beter zelfs, de Wave-table indien uw 
+geluidskaart dit ondersteunt. U kunt dit instellen in Configuratiescherm van Windows. Binnen Windows 3.1/3.11 
+in het gedeelte MIDI-mapper en binnen Windows 95 in het gedeelte Multimedia (tabblad MIDI).
+* Probeer binnen Windows met de Mediaspeler een MID-bestand (*.MID) af te spelen. Indien dit lukt, hoort u in 
+Nijntje de piepjes.
+
+P.S. Voor alle duidelijkheid: deze handelingen zijn überhaupt nodig voor het afspelen van WAV en MIDI binnen 
+Windows en heeft niets van doen met Nijntje.
+
+Sommige geluidskaarten hebben hun Wavetable-definities op harde schijf staan en is het noodzakelijk om eerst 
+middels de door de fabrikant geleverde software de Wavetable-definities naar de geluidskaart te sturen. Zie 
+voor meer informatie de handleiding van de betreffende geluidskaarten. 
+
+Kunt u binnen Windows wel WAV afspelen en hoort u in Nijntje geen geluid, dan kunt u ons dit schriftelijk 
+melden, met vermelding van de volgende gegevens:
+- Type machine (processor en intern geheugen).
+- Welke Windows-versie u gebruikt.
+- Merk en type geluidskaart.
+- Instellingen Midi-apparaat en -instrumenten.
+- Versie van de stuurbestanden voor Audio en Midi.
+
+
